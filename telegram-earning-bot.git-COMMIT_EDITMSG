@@ -1,0 +1,9 @@
+Initial commit: Complete Telegram Earning Bot System
+
+- PHP + MySQL based earning bot with Telegram webhook
+- Full admin panel (dashboard, channels, tasks, users, withdrawals, broadcast, settings)
+- Force join, referral, daily bonus, anti-fraud systems
+- PDO prepared statements for security
+- Mobile responsive admin UI
+
+Co-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>
